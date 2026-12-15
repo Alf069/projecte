@@ -6,9 +6,9 @@ Disseny i desplegament integral de la infraestructura IT segura i d'alta disponi
 L'arquitectura implementa segmentació de xarxa mitjançant VLANs, tallafocs perimetral amb VPN, emmagatzematge redundant (RAID 5 + LVM + NAS), serveis web balancejats, gestió centralitzada d'identitats (Active Directory), bastionat (*hardening*) i un pla de recuperació davant de desastres.
 
 ## 👥 Equip de Desenvolupament
-* **[Nom i Cognoms Integrant 1]** - Arquitectura de Xarxa i Seguretat Perimetral
-* **[Nom i Cognoms Integrant 2]** - Sistemes Operatius, Active Directory i Emmagatzematge
-* **[Nom i Cognoms Integrant 3]** - Serveis Web, Bases de Dades i Automatització
+* **[]** - Arquitectura de Xarxa i Seguretat Perimetral
+* **[]** - Sistemes Operatius, Active Directory i Emmagatzematge
+* **[]** - Serveis Web, Bases de Dades i Automatització
 
 ## 🗂️ Estructura del Repositori
 * `/docs`: Diagrames de topologia física i lògica (Draw.io) i documentació tècnica.
